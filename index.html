@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival de Musica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="build/css/app.css">
+</head>
+<body>
+     <header class="header">
+        <div class="contenedor contenido-header">
+            <h1>Festival de adoración</h1>
+
+            <nav class="navegacion-principal">
+                <a href="#lineup">Lineup</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#boletos">Boletos</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="video">
+        <div class="overlay">
+            <div class="contenedor contenido-video">
+                <h2>Celebrando  la Esperanza en Cristo</h2>
+                <p>Julio 2026, GTM, Guatemala.</p>
+            </div>
+        </div>
+        <video autoplay muted loop playsinline> <!--autoplay para reproducir, muted para que inicie solo y muteado, loop para repetir -->
+            <source src="video/Vídeo adoracion.mp4" type="video/mp4"/>
+            <source src="video/Vídeo adoracion.ogv" type="video/ogg"/>
+            <source src="video/Vídeo adoracion.webm" type="video/webm"/>
+        </video>
+    </div>
+
+    <section class="sobre-festival">
+        <div class="imagen">
+            <img src="src/img/Adoracion.jpg" alt="Sobre Festival" loading="lazy" width="600" height="400">
+        </div>
+        <div class="contenido-festival">
+            <h2>Celebrando  la Esperanza en Cristo</h2>
+            <p class="fecha">Julio 2026, GTM, Guatemala</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis reprehenderit, quidem distinctio porro nesciunt at laudantium, odio beatae nemo omnis repudiandae quibusdam.</p>
+        </div>
+    </section>
+
+    <section id="lineup" class="lineup">
+    <h3>Calendario</h3>
+
+        <p class="dia">Viernes 21</p>
+        <div class="escenarios-contenedor">
+            <div class="escenario bg-amarillo">
+                <p class="nombre-escenario">Adoración</p>
+
+                <ul class="calendario">
+                    <li>
+                        24:00 | <span>Marcos Witt</span>
+                    </li>
+                    <li>
+                        22:00 | <span>Danilo Montero</span>
+                    </li>
+                    <li>
+                        20:00 | <span>Jesús Adrián Romero</span>
+                    </li>
+                    <li>
+                        19:00 | <span>Christine D’Clario</span>
+                    </li>
+                    <li>
+                        18:00 | <span>Marcela Gándara</span>
+                    </li>
+                    <li>
+                        17:00 | <span>Ingrid Rosario</span>
+                    </li>
+                </ul>
+            </div> <!--.escenario-->
+
+            <div class="escenario bg-verde">
+                <p class="nombre-escenario">Gracia</p>
+
+                <ul class="calendario">
+                    <li>
+                        24:00 | <span>Marco Barrientos</span>
+                    </li>
+                    <li>
+                        22:00 | <span>Lilly Goodman</span>
+                    </li>
+                    <li>
+                        20:00 | <span>Coalo Zamorano</span>
+                    </li>
+                    <li>
+                        19:00 | <span>Aline Barros</span>
+                    </li>
+                    <li>
+                        18:00 | <span>Samuel Hernández</span>
+                    </li>
+                    <li>
+                        17:00 | <span>Ana Bolívar</span>
+                    </li>
+                </ul>
+            </div> <!--.escenario-->
+        </div> <!--.escenarios-contenedor -->
+
+
+        <p class="dia">Sábado 22</p>
+        <div class="escenarios-contenedor">
+            <div class="escenario bg-verde">
+                <p class="nombre-escenario">Esperanza</p>
+
+                <ul class="calendario">
+                    <li>
+                        24:00 | <span>Evan Craft</span>
+                    </li>
+                    <li>
+                        22:00 | <span>Majo Solís</span>
+                    </li>
+                    <li>
+                        20:00 | <span>Alex Campos</span>
+                    </li>
+                    <li>
+                        19:00 | <span>Kary Jobe</span>
+                    </li>
+                    <li>
+                        18:00 | <span>Miel San Marcos</span>
+                    </li>
+                    <li>
+                        17:00 | <span>Priscila Bueno</span>
+                    </li>
+                </ul>
+            </div> <!--.escenario-->
+
+            <div class="escenario bg-amarillo">
+                <p class="nombre-escenario">Redención</p>
+
+                <ul class="calendario">
+                    <li>
+                        24:00 | <span>Lizzy Parra</span>
+                    </li>
+                    <li>
+                        22:00 | <span>Redimi2</span>
+                    </li>
+                    <li>
+                        20:00 | <span>Sarah La Profeta</span>
+                    </li>
+                    <li>
+                        19:00 | <span>Alex Zurdo</span>
+                    </li>
+                    <li>
+                        18:00 | <span>Travy Joe</span>
+                    </li>
+                    <li>
+                        17:00 | <span>Barak</span>
+                    </li>
+                </ul>
+            </div> <!--.escenario-->
+        </div> <!--.escenarios-contenedor -->
+    </section>
+
+    <!--INICIO galeria -->
+    <section id="galeria" class="galeria">
+        <h3>Galeria</h3>
+
+        <ul class="galeria-imagenes"></ul>
+    </section> <!--FINAL galeria -->
+
+    <section id="boletos" class="contenedor-boletos">
+        <h3>Boletos</h3>
+
+        <div class="boletos">
+            <div class="pase">
+                <p class="pase-nombre">Pase 1 Día</p>
+                <header class="pase-header">
+                    <p>Incluye</p>
+                </header>
+                <div class="pase-body">
+                    <ul>
+                        <li>Acceso a ambos escenarios</li>
+                        <li>Bebida Ilimitada</li>
+                        <li>Camisa / Pulsera del Evento</li>
+                    </ul>
+                </div>
+                <footer class="pase-footer">
+                    <p>$100</p>
+                </footer>
+            </div>
+            <div class="pase">
+                <p class="pase-nombre">Pase 2 Días</p>
+                <header class="pase-header">
+                    <p>Incluye</p>
+                </header>
+                <div class="pase-body">
+                    <ul>
+                        <li>Acceso a ambos escenarios</li>
+                        <li>Bebida Ilimitada</li>
+                        <li>Camisa / Pulsera del Evento</li>
+                        <li>Acceso VIP</li>
+                    </ul>
+                </div>
+                <footer class="pase-footer">
+                    <p>$180</p>
+                </footer>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Celebrando  la Esperanza en Cristo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="build/js/app.js"></script>
+
+</body>
+</html>
